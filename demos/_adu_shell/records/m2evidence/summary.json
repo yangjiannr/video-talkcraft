@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-10-17T10:39:55.366Z",
+    "generatedAt": "2026-10-17T13:25:56.101Z",
     "mode": "default",
     "shots": 57,
     "asset404": [
@@ -122,6 +122,7 @@
       }
     ],
     "dupMd5Groups": [],
+    "diskMiss": [],
     "unknownAsset404": 0
   },
   "shots": [
@@ -131,7 +132,7 @@
       "layout": "landscape",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-landscape-f93.png",
       "md5": "e391ba314cb27b3281f11f6116ea86aa",
       "portraitReport": null,
       "checks": {
@@ -161,7 +162,7 @@
       "layout": "landscape",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-landscape-f255.png",
       "md5": "040082d5a4e47b4757867777615c74c6",
       "portraitReport": null,
       "checks": {
@@ -191,7 +192,7 @@
       "layout": "landscape",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-landscape-f418.png",
       "md5": "e11283581d3db94680b6357325eaa7b1",
       "portraitReport": null,
       "checks": {
@@ -221,7 +222,7 @@
       "layout": "portrait",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-portrait-f93.png",
       "md5": "9381506536c867127a59c59e5315c881",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -263,7 +264,7 @@
       "layout": "portrait",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-portrait-f255.png",
       "md5": "f6fbfc9f5d9d852cddeb4cdeda4cfa36",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -305,7 +306,7 @@
       "layout": "portrait",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\editorial__claim-and-response-portrait-f418.png",
       "md5": "4c017000f140c78426c71646990d54df",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -347,7 +348,7 @@
       "layout": "portrait",
       "f": 16,
       "tSource": "61.733",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\answer-to-question-portrait-f16.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vibrant-color__answer-to-question-portrait-f16.png",
       "md5": "4592bb1e6cd8daa6b93aa0dac80d392a",
       "portraitReport": {
         "schema": "adu-shell-derived/2",
@@ -382,7 +383,7 @@
       "layout": "portrait",
       "f": 43,
       "tSource": "62.633",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\answer-to-question-portrait-f43.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vibrant-color__answer-to-question-portrait-f43.png",
       "md5": "fe25e1b75abfef1614ac577998e0a10e",
       "portraitReport": {
         "schema": "adu-shell-derived/2",
@@ -417,7 +418,7 @@
       "layout": "portrait",
       "f": 71,
       "tSource": "63.567",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\answer-to-question-portrait-f71.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vibrant-color__answer-to-question-portrait-f71.png",
       "md5": "a0dd49aa43d5f57e04d9ddd5d683bba7",
       "portraitReport": {
         "schema": "adu-shell-derived/2",
@@ -452,7 +453,7 @@
       "layout": "landscape",
       "f": 42,
       "tSource": "102.930",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-landscape-f42.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-landscape-f42.png",
       "md5": "1a8559c8855fa5091c37696f0eb15ced",
       "portraitReport": null,
       "checks": {
@@ -482,7 +483,7 @@
       "layout": "landscape",
       "f": 117,
       "tSource": "105.430",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-landscape-f117.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-landscape-f117.png",
       "md5": "dd4bb319bab745a6608d6cbda5349121",
       "portraitReport": null,
       "checks": {
@@ -512,7 +513,7 @@
       "layout": "landscape",
       "f": 191,
       "tSource": "107.897",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-landscape-f191.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-landscape-f191.png",
       "md5": "c35547078de3dd4894b88d0fba341fd3",
       "portraitReport": null,
       "checks": {
@@ -542,7 +543,7 @@
       "layout": "portrait",
       "f": 42,
       "tSource": "102.930",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-portrait-f42.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-portrait-f42.png",
       "md5": "b342a3e0949c85990abd4d9d9c33e866",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -580,7 +581,7 @@
       "layout": "portrait",
       "f": 117,
       "tSource": "105.430",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-portrait-f117.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-portrait-f117.png",
       "md5": "e2839b9584c22785a787b3a076d8962a",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -618,7 +619,7 @@
       "layout": "portrait",
       "f": 191,
       "tSource": "107.897",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\prepared-to-reuse-portrait-f191.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\vivid-sticker__prepared-to-reuse-portrait-f191.png",
       "md5": "ef897c11ca84c553ced6f396d25ba496",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -656,7 +657,7 @@
       "layout": "landscape",
       "f": 54,
       "tSource": "19.550",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-landscape-f54.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-landscape-f54.png",
       "md5": "a5b077171fdaafec306ceb6a8eb6ebf5",
       "portraitReport": null,
       "checks": {
@@ -686,7 +687,7 @@
       "layout": "landscape",
       "f": 150,
       "tSource": "22.750",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-landscape-f150.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-landscape-f150.png",
       "md5": "3251482b6bf3611f08fff400900d9be7",
       "portraitReport": null,
       "checks": {
@@ -716,7 +717,7 @@
       "layout": "landscape",
       "f": 245,
       "tSource": "25.917",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-landscape-f245.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-landscape-f245.png",
       "md5": "4ee8e2df3fcaaf4f0a4608010243446d",
       "portraitReport": null,
       "checks": {
@@ -746,7 +747,7 @@
       "layout": "portrait",
       "f": 54,
       "tSource": "19.550",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-portrait-f54.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-portrait-f54.png",
       "md5": "7097ac5baba835b1ec96201329986978",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -788,8 +789,8 @@
       "layout": "portrait",
       "f": 150,
       "tSource": "22.750",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-portrait-f150.png",
-      "md5": "33316ff813e5765e35a278e8ce675e18",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-portrait-f150.png",
+      "md5": "d0acf6aa2a755191a0ed8ac334cdc45e",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
         "pack": "doubao-console-performance",
@@ -814,7 +815,7 @@
         "fontErrors": 0,
         "placeholderAssets": 0,
         "clamped": false,
-        "uniqueColors": 2651,
+        "uniqueColors": 2650,
         "visibleScenes": 3
       },
       "detail": {
@@ -830,7 +831,7 @@
       "layout": "portrait",
       "f": 245,
       "tSource": "25.917",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\three-step-chat-portrait-f245.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\doubao-console__three-step-chat-portrait-f245.png",
       "md5": "bd17075fe1c0b394b3feafdd85e00489",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -872,8 +873,8 @@
       "layout": "landscape",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f93.png",
-      "md5": "71b17019bb045da4697d9a9cd3c9e5cd",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-landscape-f93.png",
+      "md5": "559219c201da89063ce1ed5c85bc6966",
       "portraitReport": null,
       "checks": {
         "readyOk": true,
@@ -886,7 +887,7 @@
         "fontErrors": 0,
         "placeholderAssets": 0,
         "clamped": false,
-        "uniqueColors": 1024,
+        "uniqueColors": 1023,
         "visibleScenes": 1
       },
       "detail": {
@@ -902,8 +903,8 @@
       "layout": "landscape",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f255.png",
-      "md5": "565be283c1718485c1aa5a458687497a",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-landscape-f255.png",
+      "md5": "0372548198a5d61d49b4adf69486dbbe",
       "portraitReport": null,
       "checks": {
         "readyOk": true,
@@ -932,7 +933,7 @@
       "layout": "landscape",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-landscape-f418.png",
       "md5": "7ad0433d7ca650ef60d726ab23f83a1c",
       "portraitReport": null,
       "checks": {
@@ -962,7 +963,7 @@
       "layout": "portrait",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-portrait-f93.png",
       "md5": "bcf44384a8fb0cf50d9cf0131ccff021",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1004,8 +1005,8 @@
       "layout": "portrait",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f255.png",
-      "md5": "dff740268cf8aaaa7d74658593b9870b",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-portrait-f255.png",
+      "md5": "5ddc0bd8ff9e513757fbab5ef4416d90",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
         "pack": "kinetic-performance",
@@ -1046,7 +1047,7 @@
       "layout": "portrait",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\kinetic__claim-and-response-portrait-f418.png",
       "md5": "e63f5d300b9b9141b6a2a1c0612b9723",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1088,7 +1089,7 @@
       "layout": "landscape",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-landscape-f93.png",
       "md5": "a2a4fb7bbf3369a6f79366aa56538ce7",
       "portraitReport": null,
       "checks": {
@@ -1118,7 +1119,7 @@
       "layout": "landscape",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-landscape-f255.png",
       "md5": "face339b331a857d7e2c21e8b19eecc3",
       "portraitReport": null,
       "checks": {
@@ -1148,7 +1149,7 @@
       "layout": "landscape",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-landscape-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-landscape-f418.png",
       "md5": "8dddc3adbff5f807188a023e2575a150",
       "portraitReport": null,
       "checks": {
@@ -1178,7 +1179,7 @@
       "layout": "portrait",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-portrait-f93.png",
       "md5": "9dbd36c694959d97d945ddb937da702c",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1220,7 +1221,7 @@
       "layout": "portrait",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-portrait-f255.png",
       "md5": "99d46d1e2430c68838315bbdc3d4c633",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1262,7 +1263,7 @@
       "layout": "portrait",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-and-response-portrait-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\stage__claim-and-response-portrait-f418.png",
       "md5": "820be6c35485fc67091ea15928a6efb3",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1304,8 +1305,8 @@
       "layout": "landscape",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f93.png",
-      "md5": "d7396c3051cabe9e9388fcc30d9fbcd8",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-landscape-f93.png",
+      "md5": "472f28f398aace98f4e972ec2d2996bb",
       "portraitReport": null,
       "checks": {
         "readyOk": true,
@@ -1334,7 +1335,7 @@
       "layout": "landscape",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-landscape-f255.png",
       "md5": "b84dec7fffc81a2be9ed3909f880db3c",
       "portraitReport": null,
       "checks": {
@@ -1364,7 +1365,7 @@
       "layout": "landscape",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-landscape-f418.png",
       "md5": "a59e9d7a5c590f55b05d63bd45a5514c",
       "portraitReport": null,
       "checks": {
@@ -1394,7 +1395,7 @@
       "layout": "portrait",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-portrait-f93.png",
       "md5": "35ac70042cb4f8834b298cffbd2f5a8b",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1436,7 +1437,7 @@
       "layout": "portrait",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-portrait-f255.png",
       "md5": "c920af2d74155783436e3881d7229993",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1478,7 +1479,7 @@
       "layout": "portrait",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\classic__claim-into-container-portrait-f418.png",
       "md5": "dafb18108688849bbb4aafd2defae17c",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1520,7 +1521,7 @@
       "layout": "landscape",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-landscape-f93.png",
       "md5": "39b51c1f0b59008c8735dfb820c3ea2d",
       "portraitReport": null,
       "checks": {
@@ -1550,7 +1551,7 @@
       "layout": "landscape",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-landscape-f255.png",
       "md5": "5fc03d1fa3f3f28acbb1dd23614203c7",
       "portraitReport": null,
       "checks": {
@@ -1580,7 +1581,7 @@
       "layout": "landscape",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-landscape-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-landscape-f418.png",
       "md5": "ed16f6656fb0c73044c9532b9d6dd28f",
       "portraitReport": null,
       "checks": {
@@ -1610,7 +1611,7 @@
       "layout": "portrait",
       "f": 93,
       "tSource": "3.100",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f93.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-portrait-f93.png",
       "md5": "d8b45df0681ea621e544d0310e6e616f",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1652,7 +1653,7 @@
       "layout": "portrait",
       "f": 255,
       "tSource": "8.500",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f255.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-portrait-f255.png",
       "md5": "0c9c3efea9be8d16791e15785edfc93b",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1694,7 +1695,7 @@
       "layout": "portrait",
       "f": 418,
       "tSource": "13.933",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\claim-into-container-portrait-f418.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\continuous__claim-into-container-portrait-f418.png",
       "md5": "d964d86550d407bdeff704e1ba7c7d07",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1736,7 +1737,7 @@
       "layout": "landscape",
       "f": 30,
       "tSource": "41.483",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-landscape-f30.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-landscape-f30.png",
       "md5": "c23aef13194cb7d564bb4d1d1197baa5",
       "portraitReport": null,
       "checks": {
@@ -1766,7 +1767,7 @@
       "layout": "landscape",
       "f": 81,
       "tSource": "43.183",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-landscape-f81.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-landscape-f81.png",
       "md5": "eb986e8197171f92c9124c8a8511421a",
       "portraitReport": null,
       "checks": {
@@ -1796,7 +1797,7 @@
       "layout": "landscape",
       "f": 133,
       "tSource": "44.917",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-landscape-f133.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-landscape-f133.png",
       "md5": "43aad005196c98528d62f625eff1bd6d",
       "portraitReport": null,
       "checks": {
@@ -1826,7 +1827,7 @@
       "layout": "portrait",
       "f": 30,
       "tSource": "41.483",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-portrait-f30.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-portrait-f30.png",
       "md5": "8c38e4cd5d5cb33ecb3d501944ca85e1",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1868,7 +1869,7 @@
       "layout": "portrait",
       "f": 81,
       "tSource": "43.183",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-portrait-f81.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-portrait-f81.png",
       "md5": "7d54a36653a0ccd4f233968071dc71db",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1910,7 +1911,7 @@
       "layout": "portrait",
       "f": 133,
       "tSource": "44.917",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\cards-to-network-portrait-f133.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-ball__cards-to-network-portrait-f133.png",
       "md5": "e78d67b2d4fb8c055be18ce426175a70",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -1952,7 +1953,7 @@
       "layout": "landscape",
       "f": 71,
       "tSource": "16.097",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-landscape-f71.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-landscape-f71.png",
       "md5": "94ac9d52bd3e76554be4b17fb97924ab",
       "portraitReport": null,
       "checks": {
@@ -1982,7 +1983,7 @@
       "layout": "landscape",
       "f": 195,
       "tSource": "20.230",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-landscape-f195.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-landscape-f195.png",
       "md5": "7d7a2b4b360bf8acc666507834944a9a",
       "portraitReport": null,
       "checks": {
@@ -2012,7 +2013,7 @@
       "layout": "landscape",
       "f": 320,
       "tSource": "24.397",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-landscape-f320.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-landscape-f320.png",
       "md5": "df40cea89942d1a9e554b66a38065c4d",
       "portraitReport": null,
       "checks": {
@@ -2042,7 +2043,7 @@
       "layout": "portrait",
       "f": 71,
       "tSource": "16.097",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-portrait-f71.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-portrait-f71.png",
       "md5": "2591d501c9305e5c4c53fa4ff1b87065",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -2084,7 +2085,7 @@
       "layout": "portrait",
       "f": 195,
       "tSource": "20.230",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-portrait-f195.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-portrait-f195.png",
       "md5": "1dccbd9dbcc2aa6fb722b68fd4e8b520",
       "portraitReport": {
         "schema": "adu-native-portrait/1",
@@ -2126,7 +2127,7 @@
       "layout": "portrait",
       "f": 320,
       "tSource": "24.397",
-      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\apparent-tension-to-value-portrait-f320.png",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\m2evidence\\paper-balance__apparent-tension-to-value-portrait-f320.png",
       "md5": "0b8bac9b69f60699b185906ec9e7110d",
       "portraitReport": {
         "schema": "adu-native-portrait/1",

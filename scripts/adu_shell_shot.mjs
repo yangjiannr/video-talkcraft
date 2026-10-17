@@ -52,10 +52,10 @@ const MIME = {
 /* MC-02/MC-14 服务器层兜底：②类缺失资产（noise/f_0300/f_02000/mirror_cut 等，08 表登记为渲染期
  * 产物、上游不发布）常以 CSS url()/内联 style 引用，浏览器层改写存在竞态（404 可能已发出）。
  * 兜底按来源分类记账（summary.asset404）：
- *   - talk/          → placeholder-host.png（口径 b 契约映射，用户已拍板；paper-balance innerHTML 直出绕过 setFrame）
- *   - ②类策略前缀    → placeholder-frame.png（08 表登记的策略性占位，kind=strategy，不 FAIL）
- *   - 其他缺失资产   → 占位 200 但 kind=unknown，计入 FAIL（真实闭包缺口，M2 期间收敛）
- * --strict 完全关闭兜底（真 404，作为交付口径）。 */
+ *   - talk/          → placeholder-host.png（口径 b 契约映射，审查建议、待用户确认；paper-balance innerHTML 直出绕过 setFrame）
+ *   - strategy 前缀  → placeholder-frame.png（②类登记资产，kind=strategy，不 FAIL）
+ *   - unknown        → 占位 200 但计入 FAIL（真实闭包缺口，M2 期间收敛）
+ *   --strict：以上兜底（含 talk）全部关闭，缺失一律真 404（MC-14/20）。 */
 const PLACEHOLDER_PNG = path.join(ROOT, 'demos', '_adu_shell', 'assets', 'placeholder-frame.png');
 const PLACEHOLDER_HOST = path.join(ROOT, 'demos', '_adu_shell', 'assets', 'placeholder-host.png');
 const STRATEGY_PREFIXES = [
@@ -71,10 +71,15 @@ function startServer(port, strictMode) {
       if (!fp.startsWith(ROOT)) { res.writeHead(403); res.end(); return; }
       if (!fs.existsSync(fp) || fs.statSync(fp).isDirectory()) {
         const fpLow = fp.toLowerCase();
-        /* talk/*（口径 b 契约路由，用户已拍板）：任何位置缺失的 talk 图片 → placeholder-host，
-         * 先于 strict/其余兜底——paper-balance innerHTML 直出 talk/t_00001.jpg 相对页面基准
-         * 解析到壳目录（demos/_adu_shell/talk/），不在资产白名单内，须在此显式映射。 */
+        /* talk/*（口径 b 契约路由，审查建议、2026-10-17 待用户确认）：任何位置缺失的 talk 图片 → placeholder-host，
+         * paper-balance innerHTML 直出 talk/t_00001.jpg 相对页面基准解析到壳目录（demos/_adu_shell/talk/），
+         * 不在资产白名单内，须在此显式映射。MC-20：--strict 下 talk 兜底一并关闭（真 404）。 */
         if (urlPath.includes('/talk/') && /\.(png|jpe?g|svg)$/.test(fpLow)) {
+          if (strictMode) {
+            serverLog.push({ url: urlPath, kind: 'strict-404' });
+            res.writeHead(404, { 'Content-Type': 'text/plain' });
+            res.end('404 ' + urlPath); return;
+          }
           serverLog.push({ url: urlPath, kind: 'talk' });
           res.writeHead(200, { 'Content-Type': 'image/png' });
           fs.createReadStream(PLACEHOLDER_HOST).pipe(res);
@@ -215,7 +220,7 @@ async function shoot(browser, base, item, layout, frames, log, man, uiMode) {
       /* MC-13 硬断言数据（非空白判据）：可见场景数（页面端 DOM）；唯一色数（node 端 PNG 解码） */
       const visibleScenes = await page.evaluate(() =>
         [...document.querySelectorAll('.sc')].filter(s => getComputedStyle(s).display !== 'none').length);
-      const slug = `${item.unit}-${layout}-f${f}${uiMode ? '-ui' : ''}`;
+      const slug = `${item.pack.replace(/-performance$/, '')}__${item.unit}-${layout}-f${f}${uiMode ? '-ui' : ''}`;
       const pngPath = path.join(OUT_DIR, `${slug}.png`);
       await page.screenshot({ path: pngPath, clip: { x: box.x, y: box.y, width: box.width, height: box.height } });
       const md5 = crypto.createHash('md5').update(fs.readFileSync(pngPath)).digest('hex');
@@ -318,6 +323,15 @@ for (const [g, xs] of Object.entries(md5Groups)) {
   }
 }
 
+/* MC-17（闭环核查）：每条记录 png 必须能在磁盘找到同名文件且 MD5 相等（抓跨包覆盖/丢失） */
+const diskMiss = [];
+for (const x of all) {
+  if (!x.png || !x.md5) continue;
+  if (!fs.existsSync(x.png)) { diskMiss.push(`${x.unit}-${x.layout}-f${x.f}: file missing`); continue; }
+  const diskMd5 = crypto.createHash('md5').update(fs.readFileSync(x.png)).digest('hex');
+  if (diskMd5 !== x.md5) diskMiss.push(`${x.unit}-${x.layout}-f${x.f}: md5 mismatch`);
+}
+
 /* 汇总（MC-14：asset404 记账进 summary；unknown 类 = 真实闭包缺口，计入 FAIL） */
 const unknown404 = serverLog.filter(x => x.kind === 'unknown');
 const summaryPath = path.join(OUT_DIR, 'summary.json');
@@ -326,6 +340,7 @@ fs.writeFileSync(summaryPath, JSON.stringify({
     generatedAt: new Date().toISOString(), mode: strictMode ? 'strict-404' : 'default',
     shots: all.length, asset404: serverLog,
     dupMd5Groups: dupMd5,
+    diskMiss,
     unknownAsset404: unknown404.length
   },
   shots: all
@@ -337,12 +352,13 @@ const fail = all.filter(x =>
   x.checks.brokenImages > 0 || x.checks.fontErrors > 0 ||
   x.checks.visibleScenes < 1 || x.checks.uniqueColors < 20 || x.checks.clamped);
 console.log(`\n[adu_shell_shot] done in ${((Date.now() - t0) / 1000).toFixed(1)}s  shots=${all.length}  summary=${summaryPath}`);
-if (fail.length || dupMd5.length || unknown404.length) {
-  console.log(`[adu_shell_shot] FAILED/ISSUE: shots=${fail.length}  dupMd5=${dupMd5.length}  unknownAsset404=${unknown404.length}`);
+if (fail.length || dupMd5.length || unknown404.length || diskMiss.length) {
+  console.log(`[adu_shell_shot] FAILED/ISSUE: shots=${fail.length}  dupMd5=${dupMd5.length}  unknownAsset404=${unknown404.length}  diskMiss=${diskMiss.length}`);
   for (const x of fail) console.log(`  - ${x.unit}-${x.layout}-f${x.f}: ${x.error || JSON.stringify(x.checks)}`);
   for (const d of dupMd5) console.log(`  - dupMd5 ${d.group}: f${d.f1}==f${d.f2} ${d.md5}`);
   for (const u of unknown404) console.log(`  - unknownAsset404: ${u.url}`);
+  for (const m of diskMiss) console.log(`  - diskMiss: ${m}`);
   process.exit(1);
 } else {
-  console.log('[adu_shell_shot] 壳验收检查全部通过（零报错 / 无加载失败 / ready / 竖屏适配 / 非空白：唯一色数≥20、可见场景≥1、同卡帧 MD5 互异、无越界帧、无未知 404）');
+  console.log('[adu_shell_shot] 壳验收检查全部通过（零报错 / 无加载失败 / ready / 竖屏适配 / 非空白：唯一色数≥20、可见场景≥1、同卡帧 MD5 互异、无越界帧、无未知 404 / 磁盘文件 MD5 全等）');
 }
