@@ -170,7 +170,7 @@
     /* MC-03：包级依赖桩（壳适配层，不改上游）。
      *  talk：doubao/vibrant/vivid 16 卡 unit 内联 talkSrc guard，TALK_N=0 且无 TALKMAP 时 throw，
      *  仅 CONFIG.demo=true 时返回 assets/demo-presenter.svg。
-     *  口径（MC-19：审查建议 (b)，2026-10-17 起待用户确认，确认前不写入 M2 基线决策记录）：默认 (b) 统一走 talk/t_%05d.jpg → setFrame 拦 →
+     *  口径（MC-19：用户已确认 (b)，2026-10-18 拍板）：默认 (b) 统一走 talk/t_%05d.jpg → setFrame 拦 →
      *  placeholder-host.png（与 classic 一致）；?talk=demo 可切回上游 demo 讲者 SVG。 */
     window.CONFIG = window.CONFIG || {};
     if (Q.get('talk') === 'demo') {

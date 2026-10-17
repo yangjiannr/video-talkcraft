@@ -34,7 +34,7 @@ if (!TALK_N) { if (CONFIG.demo) return 'assets/demo-presenter.svg'; throw Error(
 ```
 
 - `TALK_N=0` 且无 TALKMAP 时**直接 throw**（pageerror 每帧一次）；仅 `CONFIG.demo === true` 返回 `assets/demo-presenter.svg`。
-- **M1 壳处置（MC-03；口径 b 为审查建议，MC-19 待用户确认）**：默认 `CONFIG.talkFrames=1`、`CONFIG.demo=false` → 所有包统一走 lib.js/unit 内联 fallback `talk/t_%05d.jpg` → 壳 setFrame 拦 / 服务器 talk 契约路由 → placeholder-host.png（与 classic 同视觉）；`?talk=demo` 才切回上游 demo 讲者 SVG。**人像位口径（按包分述）**：10 包全部 = placeholder-host（口径 b 统一）；classic/editorial/paper-ball 走 lib.js fallback，doubao/vibrant/vivid 走 unit 内联 guard（TALK_N=1 不再 throw），paper-balance innerHTML 直出由服务器 talk 路由 200。
+- **M1 壳处置（MC-03；口径 b 已由用户确认，2026-10-18 拍板）**：默认 `CONFIG.talkFrames=1`、`CONFIG.demo=false` → 所有包统一走 lib.js/unit 内联 fallback `talk/t_%05d.jpg` → 壳 setFrame 拦 / 服务器 talk 契约路由 → placeholder-host.png（与 classic 同视觉）；`?talk=demo` 才切回上游 demo 讲者 SVG。**人像位口径（按包分述）**：10 包全部 = placeholder-host（口径 b 统一）；classic/editorial/paper-ball 走 lib.js fallback，doubao/vibrant/vivid 走 unit 内联 guard（TALK_N=1 不再 throw），paper-balance innerHTML 直出由服务器 talk 路由 200。
 
 ## 2. 运行时初始化依赖（逐包登记）
 

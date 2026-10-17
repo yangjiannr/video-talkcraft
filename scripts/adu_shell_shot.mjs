@@ -52,7 +52,7 @@ const MIME = {
 /* MC-02/MC-14 服务器层兜底：②类缺失资产（noise/f_0300/f_02000/mirror_cut 等，08 表登记为渲染期
  * 产物、上游不发布）常以 CSS url()/内联 style 引用，浏览器层改写存在竞态（404 可能已发出）。
  * 兜底按来源分类记账（summary.asset404）：
- *   - talk/          → placeholder-host.png（口径 b 契约映射，审查建议、待用户确认；paper-balance innerHTML 直出绕过 setFrame）
+ *   - talk/          → placeholder-host.png（口径 b 契约映射，用户已确认 2026-10-18；paper-balance innerHTML 直出绕过 setFrame）
  *   - strategy 前缀  → placeholder-frame.png（②类登记资产，kind=strategy，不 FAIL）
  *   - unknown        → 占位 200 但计入 FAIL（真实闭包缺口，M2 期间收敛）
  *   --strict：以上兜底（含 talk）全部关闭，缺失一律真 404（MC-14/20）。 */
@@ -71,7 +71,7 @@ function startServer(port, strictMode) {
       if (!fp.startsWith(ROOT)) { res.writeHead(403); res.end(); return; }
       if (!fs.existsSync(fp) || fs.statSync(fp).isDirectory()) {
         const fpLow = fp.toLowerCase();
-        /* talk/*（口径 b 契约路由，审查建议、2026-10-17 待用户确认）：任何位置缺失的 talk 图片 → placeholder-host，
+        /* talk/*（口径 b 契约路由，用户已确认 2026-10-18）：任何位置缺失的 talk 图片 → placeholder-host，
          * paper-balance innerHTML 直出 talk/t_00001.jpg 相对页面基准解析到壳目录（demos/_adu_shell/talk/），
          * 不在资产白名单内，须在此显式映射。MC-20：--strict 下 talk 兜底一并关闭（真 404）。 */
         if (urlPath.includes('/talk/') && /\.(png|jpe?g|svg)$/.test(fpLow)) {

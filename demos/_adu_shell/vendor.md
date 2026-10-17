@@ -37,7 +37,7 @@ URL 可 `&version=` 覆盖；classic 1.0.0 仅历史横版参照（无 layouts�
 | 资产解析 `resolveAsset` | 表驱动（08 表②类缺失前缀 + ①类已收）：命中缺失 → 占位不发请求；命中已收 → 真取；未知 → 按前缀解析 + error 兜底。`setFrame` 层与 `#world` MutationObserver 共用（MC-02） |
 | CSS 级重写 | style 标签 + 内联 style 属性 `url()` 中的 ②类缺失资产 → 占位（MC-02；observer 挂 `document.documentElement`，覆盖 body） |
 | 服务器层兜底 | 截图脚本静态服务器按来源分类记账 `summary.meta.asset404`：`talk/` → placeholder-host（口径 b 契约路由，先于 strict）；②类策略前缀 → placeholder-frame（strategy）；其他缺失 → 占位 200 但计入 FAIL（unknown）；`--strict` 完全关闭（真 404 交付口径，MC-14） |
-| talk 桩 | 默认口径 b（审查建议，MC-19 待用户确认）：`CONFIG.talkFrames=1` + `CONFIG.demo=false` → 10 包统一 `talk/t_%05d.jpg` → placeholder-host；`?talk=demo` 切上游 demo 讲者 SVG。paper-balance innerHTML 直出由服务器 talk 路由 200（`--strict` 下 talk 一并真 404，MC-20） |
+| talk 桩 | 默认口径 b（**用户已确认，2026-10-18 拍板**）：`CONFIG.talkFrames=1` + `CONFIG.demo=false` → 10 包统一 `talk/t_%05d.jpg` → placeholder-host；`?talk=demo` 切上游 demo 讲者 SVG。paper-balance innerHTML 直出由服务器 talk 路由 200（`--strict` 下 talk 一并真 404，MC-20） |
 | VOX 桩 | doubao 四卡 `window.DOUBAO_OUTPUT_VOX` 等长全 0（`?stub_vox=0` 关闭），voxAt() 不 throw（MC-04） |
 | MACRO_PLAN | 横竖统一注入（end_frame 由 `getEnd()` = 已注册场景 e 最大值推，**不用 CONFIG.end**——MC-11） |
 | 片尾淡出 END | `getEnd()`：`Math.max(...SCENES.map(s=>s.e))`（MC-11：CONFIG.end 是 race 端点 1/0，作片长来源曾致 33/44 卡全黑） |
