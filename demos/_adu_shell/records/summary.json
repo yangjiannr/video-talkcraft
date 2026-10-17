@@ -1,0 +1,660 @@
+{
+  "meta": {
+    "generatedAt": "2026-10-17T10:41:05.970Z",
+    "mode": "default",
+    "shots": 18,
+    "asset404": [],
+    "dupMd5Groups": [],
+    "unknownAsset404": 0
+  },
+  "shots": [
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "landscape",
+      "f": 60,
+      "tSource": "2.000",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-landscape-f60.png",
+      "md5": "63902684cc7761627023f04b0b49794b",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 492,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "landscape",
+      "f": 260,
+      "tSource": "8.667",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-landscape-f260.png",
+      "md5": "18ba7f990d31dadf93876ddaf4e44663",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 802,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "landscape",
+      "f": 400,
+      "tSource": "13.333",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-landscape-f400.png",
+      "md5": "fb0c632ffe8d05d06c89b1675ff4b967",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 959,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "portrait",
+      "f": 60,
+      "tSource": "2.000",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-portrait-f60.png",
+      "md5": "3ac4640884d9d6886a80906e612cf528",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "claim-into-container"
+        ],
+        "islands": 22,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 341,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "portrait",
+      "f": 260,
+      "tSource": "8.667",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-portrait-f260.png",
+      "md5": "26604e045e73402e3e7a88a3af36554b",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "claim-into-container"
+        ],
+        "islands": 22,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 687,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "claim-into-container",
+      "layout": "portrait",
+      "f": 400,
+      "tSource": "13.333",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\claim-into-container-portrait-f400.png",
+      "md5": "f24ec4992a0be371e49adcc5f77e75be",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "claim-into-container"
+        ],
+        "islands": 22,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 849,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "landscape",
+      "f": 90,
+      "tSource": "71.600",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-landscape-f90.png",
+      "md5": "90fff1f5629950d8b7b3e39519c391e6",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 159,
+        "clamped": false,
+        "uniqueColors": 1087,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "landscape",
+      "f": 190,
+      "tSource": "74.933",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-landscape-f190.png",
+      "md5": "61f68b89aeadf77d7850cbc8b7ce1fd6",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 159,
+        "clamped": false,
+        "uniqueColors": 1148,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "landscape",
+      "f": 340,
+      "tSource": "79.933",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-landscape-f340.png",
+      "md5": "116cf56f2d3d32f439e4b8371d3ee124",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 160,
+        "clamped": false,
+        "uniqueColors": 1170,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "portrait",
+      "f": 90,
+      "tSource": "71.600",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-portrait-f90.png",
+      "md5": "90a546e89c212fdaab396d9c8e470905",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "evidence-focus"
+        ],
+        "islands": 12,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 9,
+        "clamped": false,
+        "uniqueColors": 847,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "portrait",
+      "f": 190,
+      "tSource": "74.933",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-portrait-f190.png",
+      "md5": "a2ef409bcb65c81acdab771ebc6b4f68",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "evidence-focus"
+        ],
+        "islands": 12,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 11,
+        "clamped": false,
+        "uniqueColors": 872,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "evidence-focus",
+      "layout": "portrait",
+      "f": 340,
+      "tSource": "79.933",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\evidence-focus-portrait-f340.png",
+      "md5": "e2e8656de3f64c92eedc8fb1ef137d26",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "evidence-focus"
+        ],
+        "islands": 12,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 10,
+        "clamped": false,
+        "uniqueColors": 910,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "landscape",
+      "f": 60,
+      "tSource": "86.300",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-landscape-f60.png",
+      "md5": "66c9fda4965bc435633e023fb9a602e2",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 443,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "landscape",
+      "f": 170,
+      "tSource": "89.967",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-landscape-f170.png",
+      "md5": "5541cbdc2fba9cd65075bca51e31998a",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 846,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "landscape",
+      "f": 430,
+      "tSource": "98.633",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-landscape-f430.png",
+      "md5": "36b373e3bee10aead0a15d3f02b180f4",
+      "portraitReport": null,
+      "checks": {
+        "readyOk": true,
+        "portraitOk": null,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 442,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "portrait",
+      "f": 60,
+      "tSource": "86.300",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-portrait-f60.png",
+      "md5": "5aef8cb235a43f4ad257cc6eccdacbdf",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "decompose-and-consolidate"
+        ],
+        "islands": 17,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 328,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "portrait",
+      "f": 170,
+      "tSource": "89.967",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-portrait-f170.png",
+      "md5": "ced3b9c1e423262e77bf20bf5cbcd01f",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "decompose-and-consolidate"
+        ],
+        "islands": 17,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 654,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    },
+    {
+      "pack": "classic-performance",
+      "unit": "decompose-and-consolidate",
+      "layout": "portrait",
+      "f": 430,
+      "tSource": "98.633",
+      "png": "D:\\100project\\yj-video-talkcraft\\demos\\_adu_shell\\records\\decompose-and-consolidate-portrait-f430.png",
+      "md5": "a072ced5e315eb28cb3cd4f1d6834f4d",
+      "portraitReport": {
+        "schema": "adu-native-portrait/1",
+        "pack": "classic-performance",
+        "width": 1080,
+        "height": 1920,
+        "scenes": [
+          "decompose-and-consolidate"
+        ],
+        "islands": 17,
+        "sourceClock": "unchanged",
+        "audioClock": "unchanged",
+        "status": "geometry-ready-needs-episode-audiovisual-review"
+      },
+      "checks": {
+        "readyOk": true,
+        "portraitOk": true,
+        "consoleErrors": 0,
+        "pageErrors": 0,
+        "failed": 0,
+        "rejections": 0,
+        "brokenImages": 0,
+        "fontErrors": 0,
+        "placeholderAssets": 0,
+        "clamped": false,
+        "uniqueColors": 494,
+        "visibleScenes": 1
+      },
+      "detail": {
+        "errors": [],
+        "pageErrors": [],
+        "failed": [],
+        "rejections": []
+      }
+    }
+  ]
+}

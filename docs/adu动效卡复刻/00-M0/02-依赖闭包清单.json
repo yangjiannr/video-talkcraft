@@ -1,0 +1,1548 @@
+[
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "README.md",
+    "sha256": "8215810fd4680898c26e7a5dc0564aeb449988d46bdaa3bf880a6becb861b4d2",
+    "size": 1552,
+    "cat": "doc"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "918da5e4cf57d2d417c0e27b289c4201d28378e8b164a60453a11674863c9467",
+    "size": 3667,
+    "cat": "doc"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "config.js",
+    "sha256": "5eb45adfa7fc5065816249d367acbec0a2f0df874cb27555deed3fb2d103674c",
+    "size": 146,
+    "cat": "config"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "lib.js",
+    "sha256": "48faf877384f842070f225a905bc75aec103d34f8c454c8c51de19abce10c55b",
+    "size": 13862,
+    "cat": "lib"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "fd96af6257e9f005ad0627ffd2ab714ff67846b7c61d8ffbe31afac4fc108e31",
+    "size": 147055,
+    "cat": "manifest"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "42a8e41122475bf8dde5b905098eb53ea58ebb3f7cd4ca8502313dd609590508",
+    "size": 15810,
+    "cat": "layout"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "review.json",
+    "sha256": "17b2dae3a858b981d7a917460a0d596f4444eca21d2f1ef42d49f60c98b060dc",
+    "size": 341,
+    "cat": "doc"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "style.css",
+    "sha256": "57d47273749b079df15412f7b07fcbb85da1f087611eae2a3949cae3907a5af9",
+    "size": 4317,
+    "cat": "style"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/animated-contents.js",
+    "sha256": "7b2559429cc2dcb7fb96ad46f5edc1b2bc0883a605a0d2c144cd5988024d1f1f",
+    "size": 3950,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/basic-keyword.js",
+    "sha256": "bb8253647e177ac989added476f705976152d19838b6560a0cc4a86270a9072c",
+    "size": 908,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/basic-points.js",
+    "sha256": "a64403f6facaa0103a15ea48054ed3f85c9cb1ae04da1c845628163709057f79",
+    "size": 932,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/basic-summary.js",
+    "sha256": "71b56f99993535ac0185b34ba451f303f11ddb6790992fe9a5fe00741eeee161",
+    "size": 911,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/claim-and-response.js",
+    "sha256": "8dc7ae6048aba879a1bf78f18fb0953c280ceb7a9b61b50815401aee89697fd0",
+    "size": 4040,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/claim-to-evolving-timeline.js",
+    "sha256": "17731232e9d6e6f55f594b3b2c290d7b8ebc88181050efc56b3079cbd123ca7e",
+    "size": 3700,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/closing-with-invitation.js",
+    "sha256": "cda8bf6fea94fb1ce301622b46a70e18348ca4478cb3bff2e0063eed5eb548e2",
+    "size": 3651,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "2417287b26a7ef86713d520539c0f2a6f0a71108bc79082b7d72f410df2e9890",
+    "size": 4717,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/evidence-and-focus.js",
+    "sha256": "b2613f2f343cedefd53cb947b85ef5029a7c2050dccc9034c57cc7edf91b1e56",
+    "size": 3888,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/evidence-to-handbook.js",
+    "sha256": "340a8662a5031cf77b2baea34498e5fc53a5c3a51030a3c344ee5e4eaf160fc7",
+    "size": 4800,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/recap-to-evidence-to-incident.js",
+    "sha256": "b5bafe4391255497f1c90f709ceb86446610ff1f0a5c09fa9c42615772e3a781",
+    "size": 3841,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/simplify-and-interrupt.js",
+    "sha256": "329ca10c67d80c39789eecfc80c0ab1098a7700209b202e98dd65fe1c63e441f",
+    "size": 4554,
+    "cat": "unit"
+  },
+  {
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/transfer-and-consequence.js",
+    "sha256": "d619406c28d6b24aae6e3b3c117f017c5975b4d13444f8df98acaf43f46359b9",
+    "size": 4522,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "b0935dddf8ea8408710bb61dce7100a2a08d5bf320d9a694d7d0ed02f87c762f",
+    "size": 1580,
+    "cat": "doc"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "2cade3261a7e79097a238a033ba02db4b45b3be11a170d7acba9ce1ab659c929",
+    "size": 154800,
+    "cat": "doc"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "fe3c2e37e9e115a34b3d86650d60ee8f772e2e33982be2909ea0c460ff619dd9",
+    "size": 156,
+    "cat": "config"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "cd7c4133b4a0c711752df8d229b3e4ebf999cc8cfdcef4a63ab50b3f7c06cfad",
+    "size": 13893,
+    "cat": "lib"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "a9155680756b62302f95971fde0e8ef0c65a75eea2ca8bdcd4d2a87b4aca5c0c",
+    "size": 51842,
+    "cat": "manifest"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "d3f8ae82821716006cbdbc86763ff9d9de77399ce87e2d156ad617cf4941f12d",
+    "size": 1205,
+    "cat": "layout"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "214fc6faa444526490dd300b0486ced645d32b214504dcae30e6f92d2f06b3fb",
+    "size": 3250,
+    "cat": "style"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "typography.js",
+    "sha256": "6e3472d21e9ae6334fe5ab33c59fd524bb18a67bab1e22f9fbf0f3ca024a1f10",
+    "size": 2365,
+    "cat": "runtime"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/answer-to-question.js",
+    "sha256": "e3b5c0c2424c3f7e9f31998dfde883dc6e1776a258ee408627e70d65eb3a13b9",
+    "size": 81111,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/basic-keyword.js",
+    "sha256": "50725cc14ae2244cd33f39180568de4ed4d48d6d6fdce75a6f8b04ce880b248e",
+    "size": 80745,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/basic-points.js",
+    "sha256": "2afff59bc7af98a7960379c1760047eca516a495cf4d2d4d1c6b732487552042",
+    "size": 81165,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/basic-summary.js",
+    "sha256": "511fa0fa10a64a19dbc0c9f5402d08f069eb9258a818212d1f77878274a7ed5c",
+    "size": 81015,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/cost-to-verdict.js",
+    "sha256": "4b9376a600e18d4b556a9b0cc55f766fb107ae11d8e2de7dc0634e03bf2d9952",
+    "size": 83341,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/echo-focus.js",
+    "sha256": "361fc0828eda633cdbd173faaab984f318c343316fa664f4f8cd7c4a2f7d1b4f",
+    "size": 80809,
+    "cat": "unit"
+  },
+  {
+    "pack": "vibrant-color-performance",
+    "version": "0.1.1-candidate",
+    "rel": "units/steps-to-uniformity.js",
+    "sha256": "c4705feb90db5ff25de1be1a5a1bc8518fe694c08f4476e03250d31d1b5bd5af",
+    "size": 82523,
+    "cat": "unit"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "README.md",
+    "sha256": "17832253976da3cab3fee10a55655f06268ac1972d4859625df92d265acb648d",
+    "size": 1586,
+    "cat": "doc"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "ea876e3fc9342bfcc10c109fb01ab4c50c78d702246ccab851446cf31868d5b2",
+    "size": 4305,
+    "cat": "doc"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "config.js",
+    "sha256": "bff860aab3622a42823031593d97c3654c04997ebd3d84d787ae542a3cdc751f",
+    "size": 157,
+    "cat": "config"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "lib.js",
+    "sha256": "48faf877384f842070f225a905bc75aec103d34f8c454c8c51de19abce10c55b",
+    "size": 13862,
+    "cat": "lib"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "78a28aad4fc5a7f1b457f3adfb85c6bca29bf31988f4a53a3bb7f41bc8894150",
+    "size": 63342,
+    "cat": "manifest"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "1f71706adfe34463150bb7bcdf68da8dcac547abf01144c3889dd791284fe930",
+    "size": 755,
+    "cat": "style"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "fdf52f4b8b19d152e8e277d6bf8c8686c844af985bdf22749f73a8f3ef75d8ec",
+    "size": 4570,
+    "cat": "layout"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "review.json",
+    "sha256": "08d50a1d646b1b33b861b7c5f02e493abc0c267ed4e04c18c0950730ecfc1d5b",
+    "size": 340,
+    "cat": "doc"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "sticker_fonts.js",
+    "sha256": "343550eebe1e56f607f6755b258b511a9765bc994d09c5d19e002c111d4919c9",
+    "size": 149,
+    "cat": "runtime"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "style.css",
+    "sha256": "5f9a19adbfc279b5cda64f56eeb4592abd5f31a2110ad28e614a8cc7988292bc",
+    "size": 6117,
+    "cat": "style"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "typography.js",
+    "sha256": "0db6bdc15b7509a8f9e85f104ac86b2f3230bdcd848c8ddcdcd4cdf5139d0896",
+    "size": 1641,
+    "cat": "runtime"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "units/feedback-to-update-natural-end.js",
+    "sha256": "f3c0e803a2f332af66f39173f36bbc383a7dbfc7e6e05a53182a5cc8f95a8acc",
+    "size": 50428,
+    "cat": "unit"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "units/feedback-to-update.js",
+    "sha256": "c2c59c3866b3e1b3ccdd636803e2e41a7d2b93fdeb727d790fbfe23c445f0444",
+    "size": 49865,
+    "cat": "unit"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "units/keyword-to-conclusion.js",
+    "sha256": "4575bed5fb799126b1c8646a383f3c28798dfb9837765838d71f9597d660f52d",
+    "size": 50135,
+    "cat": "unit"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "units/prepared-to-reuse-natural-end.js",
+    "sha256": "bd745e6ee176f2d4e11ef5e8ff5bf7dfdca4c11440f3e7916b5d0c0c6cccc299",
+    "size": 50795,
+    "cat": "unit"
+  },
+  {
+    "pack": "vivid-sticker-performance",
+    "version": "0.2.1-candidate",
+    "rel": "units/prepared-to-reuse.js",
+    "sha256": "3eb48eba79b8cc090aeaf356e82292343d9645a1a976bfeada15259f7c0cf4e5",
+    "size": 50236,
+    "cat": "unit"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "README.md",
+    "sha256": "7ea832b7d8bd55b9a32062c92aa4b38435d2da0c337a34f38fc4b5020d454ebf",
+    "size": 1590,
+    "cat": "doc"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "083b2298c836d03811f36d6182b1ca26bc6d598e102e3c97107b58a32566769c",
+    "size": 2894,
+    "cat": "doc"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "config.js",
+    "sha256": "bff860aab3622a42823031593d97c3654c04997ebd3d84d787ae542a3cdc751f",
+    "size": 157,
+    "cat": "config"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "doubao_fonts.js",
+    "sha256": "9ba857cc3a0332d0d18cf9977975130a7c38f347290d96e86267ef68dd1f4a6d",
+    "size": 148,
+    "cat": "runtime"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "lib.js",
+    "sha256": "48faf877384f842070f225a905bc75aec103d34f8c454c8c51de19abce10c55b",
+    "size": 13862,
+    "cat": "lib"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "20f0ab48463b584657fce6cec6921c980dea8363fd8ab4fc1c77908dd51e75a7",
+    "size": 75461,
+    "cat": "manifest"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "4dff83a017815246f98de51aa00c3349c1f021486e5f9e38d596f21e00b10ba1",
+    "size": 14609,
+    "cat": "layout"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "review.json",
+    "sha256": "bbccdcbbafb9baa7dca9d3b5ece3b55cfef4d4ef3661c9a900e84f7d4f888b99",
+    "size": 340,
+    "cat": "doc"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "style.css",
+    "sha256": "8d2b210258186315b80fc7d8a25871d982e7ae9f4e130e0b9a2825136d08eb2c",
+    "size": 9752,
+    "cat": "style"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "units/delivery-reading-complete.js",
+    "sha256": "096661d5b1771b786211b641ff97591c919af14ef1da4efb399638604eacb6bc",
+    "size": 52301,
+    "cat": "unit"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "units/fusion-success.js",
+    "sha256": "d533a3090e2ded2a878a41ce6949a06c7a23f1dd9a62f08157cd6973a405e5f3",
+    "size": 49324,
+    "cat": "unit"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "units/manual-agents-delivery.js",
+    "sha256": "d3b095f146b40534d61e6656cb6d0e21ffeb8f65a64b7a71e37374b55e3a3745",
+    "size": 51742,
+    "cat": "unit"
+  },
+  {
+    "pack": "doubao-console-performance",
+    "version": "0.3.1-candidate",
+    "rel": "units/three-step-chat.js",
+    "sha256": "aa53b1ab1b19e25ac8b5bafbf30499ac4380c638cfd18969ad9fb416b906c93a",
+    "size": 52383,
+    "cat": "unit"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "README.md",
+    "sha256": "1c1ed2cc5f29ade43a7f1d93c876d192690fd594279d1169d5c2c5b580bcfdb4",
+    "size": 1549,
+    "cat": "doc"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "3597311f8f9fb8fe508965fe3559c0d6f3bee99e2ec9a3567f0295ed75041a84",
+    "size": 5428,
+    "cat": "doc"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "config.js",
+    "sha256": "bff860aab3622a42823031593d97c3654c04997ebd3d84d787ae542a3cdc751f",
+    "size": 157,
+    "cat": "config"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "lib.js",
+    "sha256": "48faf877384f842070f225a905bc75aec103d34f8c454c8c51de19abce10c55b",
+    "size": 13862,
+    "cat": "lib"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "4188f1f56696be59bbfbd87aefdb9c8f960cb459e9ad148179352ab9bb24e32f",
+    "size": 53093,
+    "cat": "manifest"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "99aef314424aa87d8707093ac28b3a4c1d11aad622a3f0a2ea1d750e11ac254a",
+    "size": 14533,
+    "cat": "layout"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "review.json",
+    "sha256": "cf9724e1433dbe79a1019d078fd4f0e6b535ecf2dc1b94d1a9988bcddb40c6f6",
+    "size": 340,
+    "cat": "doc"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "style.css",
+    "sha256": "e9c4546df676c87ba60c8d9777fbe9cdc383817fc28e3e6e2c90350d2f528e6e",
+    "size": 4381,
+    "cat": "style"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/claim-and-response.js",
+    "sha256": "7cd0d13bc79b92df9c5ddba65a40a3eab0e658ea8be6191370cbbb7665ce2393",
+    "size": 4691,
+    "cat": "unit"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "0837ea2a9f7f4529a0d3bab7bf7e19b8f7956537e5799e19e5fee0bc0d8c1cd2",
+    "size": 4106,
+    "cat": "unit"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/evidence-and-focus.js",
+    "sha256": "4e7deaf7471b38b400598c7f8fa0ca90b982cec5ca37be2f255e6dd9807cbffb",
+    "size": 4803,
+    "cat": "unit"
+  },
+  {
+    "pack": "kinetic-performance",
+    "version": "1.2.1-candidate",
+    "rel": "units/three-items-consolidate.js",
+    "sha256": "67e7dfb90f753c234a051141d49c3197e4ee97dbb06820cdd4e3f07c9b6c1194",
+    "size": 4075,
+    "cat": "unit"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "9e15694959b8f546e83045efd043bf2ace8caf6e4c0c991e593501b4605801f7",
+    "size": 1550,
+    "cat": "doc"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "3e13bc73a152a6626d7722f38b291cada0075fb99bb3d2001c27d2c1a3454ee6",
+    "size": 4940,
+    "cat": "doc"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "03695c9ebeea6897245f792d67ed44345ac4caaca8bed8b3ab7a6f005d7d7d64",
+    "size": 390,
+    "cat": "config"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "006130752693eb083d6b1a9187ee69bac11b207fbe9a2183e76e49d2dfbe729f",
+    "size": 35195,
+    "cat": "manifest"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "ebbd7ab6ca09f2010e01fa0bd95e7630981e9ea4b092646a1a0a0df09c04871e",
+    "size": 14509,
+    "cat": "layout"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "review.json",
+    "sha256": "c443fded3f220c51838bc815c220705013a52abad46ec4eb8479c9a14acaad06",
+    "size": 798,
+    "cat": "doc"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "443a828ca6d206a4b148c7acd38669156e48c4f977f4a9bf503bfe009832ad92",
+    "size": 6082,
+    "cat": "style"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/claim-and-response.js",
+    "sha256": "39bc3f3577abb71513703133f51638947a42c3cbb7171d24b7cb92666cd65603",
+    "size": 4885,
+    "cat": "unit"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "63f3354311fc4c413e11a08ff92e0cfe1408347c0774ab615b2cff3046b3e51d",
+    "size": 4920,
+    "cat": "unit"
+  },
+  {
+    "pack": "stage-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/evidence-and-focus.js",
+    "sha256": "42785febdbbda540f290b2df5c4455633e375399d8c40125dab08fb795ab31af",
+    "size": 4225,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "LICENSE",
+    "sha256": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+    "size": 1067,
+    "cat": "other"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "2e700841f520b2ac312aa18c19efcf5246d95088505e5631e51c1758f9ab3324",
+    "size": 1543,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "26e2ae3e409b2c4126962ec830edaa6e589abe8e739ea698515d814e0f496648",
+    "size": 3332,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "03695c9ebeea6897245f792d67ed44345ac4caaca8bed8b3ab7a6f005d7d7d64",
+    "size": 390,
+    "cat": "config"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "f699e6e94ee32618b681b1164072ad8233260d5b0e558c882f94be1b18161d62",
+    "size": 38208,
+    "cat": "manifest"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "ebbd7ab6ca09f2010e01fa0bd95e7630981e9ea4b092646a1a0a0df09c04871e",
+    "size": 14509,
+    "cat": "layout"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "review.json",
+    "sha256": "c443fded3f220c51838bc815c220705013a52abad46ec4eb8479c9a14acaad06",
+    "size": 798,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "3644fefb556c4a2a2f47d1799c524a8e010452f9f68bf616f6785fb0e7213887",
+    "size": 4317,
+    "cat": "style"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/claim-into-container.js",
+    "sha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+    "size": 6245,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+    "size": 6092,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/evidence-focus.js",
+    "sha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+    "size": 5175,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "LICENSE",
+    "sha256": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+    "size": 1067,
+    "cat": "other"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "README.md",
+    "sha256": "55194ade3568e647809ed623b9c45ca059ec17ec186ef5e2098083348b5c00e1",
+    "size": 4069,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "audio_timeline.json",
+    "sha256": "26e2ae3e409b2c4126962ec830edaa6e589abe8e739ea698515d814e0f496648",
+    "size": 3332,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "config.js",
+    "sha256": "03695c9ebeea6897245f792d67ed44345ac4caaca8bed8b3ab7a6f005d7d7d64",
+    "size": 390,
+    "cat": "config"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "manifest.json",
+    "sha256": "b5e2b4603233e77170a6c8e965f861368affe2e468bbc09f4051b4abeedfe6b4",
+    "size": 36712,
+    "cat": "manifest"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "review.json",
+    "sha256": "06513ec1d8ca3d1d504338084f86778bab6b3d8fbf6335243abd998aabd09998",
+    "size": 1609,
+    "cat": "doc"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "style.css",
+    "sha256": "3644fefb556c4a2a2f47d1799c524a8e010452f9f68bf616f6785fb0e7213887",
+    "size": 4317,
+    "cat": "style"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "units/claim-into-container.js",
+    "sha256": "6dda3cacea9d11239f594807c4c7abdb8c5a202f22a21918062f0bc26b2da577",
+    "size": 6245,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "3e002508e96c802c7c7a25f96fb088f1f4db3e84767ac62846118ef58928874f",
+    "size": 6092,
+    "cat": "unit"
+  },
+  {
+    "pack": "classic-performance",
+    "version": "1.0.0",
+    "rel": "units/evidence-focus.js",
+    "sha256": "2e0ac04a41d46a55354af09c183d515ceaa7e59657b773bdeaedb72efb6f2678",
+    "size": 5175,
+    "cat": "unit"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "LICENSE",
+    "sha256": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+    "size": 1067,
+    "cat": "other"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "d181d81d3787758b4b2581d479fee54af4fe5641c5f0e523ae8a1a7429a2271c",
+    "size": 1546,
+    "cat": "doc"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "40970e56a4d1880fcef0225e38075f51162ab054d8f05bba5852456c2ba1d8ee",
+    "size": 3662,
+    "cat": "doc"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "03695c9ebeea6897245f792d67ed44345ac4caaca8bed8b3ab7a6f005d7d7d64",
+    "size": 390,
+    "cat": "config"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "ac3dfebd14c0069e3c687e86c798f22f7700423ebfb6a511fbaa0e321e37918b",
+    "size": 35404,
+    "cat": "manifest"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "motion.js",
+    "sha256": "0618fac74ae393dda4745f6b71c151678ef3a465a8399740faa1ee67decfb3d9",
+    "size": 698,
+    "cat": "runtime"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "ebbd7ab6ca09f2010e01fa0bd95e7630981e9ea4b092646a1a0a0df09c04871e",
+    "size": 14509,
+    "cat": "layout"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "review.json",
+    "sha256": "9c7a68d32b4efc6eebb6fa75324445767932e16fadeff4f9d22d17fbfa46c878",
+    "size": 798,
+    "cat": "doc"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "3644fefb556c4a2a2f47d1799c524a8e010452f9f68bf616f6785fb0e7213887",
+    "size": 4317,
+    "cat": "style"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/claim-into-container.js",
+    "sha256": "917fb644defb4d5b4d5637a7b0b5eb3e037c959431fd40b57698df98ae1c6c6b",
+    "size": 8963,
+    "cat": "unit"
+  },
+  {
+    "pack": "continuous-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/decompose-and-consolidate.js",
+    "sha256": "3949f08a380e4c647dfb7b57afe32983c742b76fc61b65174435968ac1520f2e",
+    "size": 8518,
+    "cat": "unit"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "LICENSE",
+    "sha256": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+    "size": 1067,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "38f82c7324726a0110c8aeccbf6cd95a7fa2680aeefcab5cb2b1297fc0b70b13",
+    "size": 1553,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "675ccfb5e3befdaafb4a4cc05d9640d446b8e8d60589cc773391f085d12f3ba2",
+    "size": 873,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "03695c9ebeea6897245f792d67ed44345ac4caaca8bed8b3ab7a6f005d7d7d64",
+    "size": 390,
+    "cat": "config"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "fonts_ready.js",
+    "sha256": "b7da66995346e87a07807af816ea3c0215e7eff1d300bac7f124db882acfd5d0",
+    "size": 198,
+    "cat": "runtime"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "122da150942f09a5ae66b467a94726010f8ac4b1f241c5759283546f9dc67272",
+    "size": 31989,
+    "cat": "manifest"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "ebbd7ab6ca09f2010e01fa0bd95e7630981e9ea4b092646a1a0a0df09c04871e",
+    "size": 14509,
+    "cat": "layout"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "review.json",
+    "sha256": "9c7a68d32b4efc6eebb6fa75324445767932e16fadeff4f9d22d17fbfa46c878",
+    "size": 798,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "df83cb93f0a0351e7835422763a21746f858ee9b66bd5b9b09f46c0c96458868",
+    "size": 426032,
+    "cat": "style"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-anton.txt",
+    "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "size": 4484,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-caveat.txt",
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+    "size": 4385,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-geist.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-geistmono.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/calendar-to-delivery.js",
+    "sha256": "271e15c7d397e793d8f33bc5d4c9b1eaef6b178b624446155063a42f9610f894",
+    "size": 39019,
+    "cat": "unit"
+  },
+  {
+    "pack": "paper-ball-performance",
+    "version": "1.1.1-candidate",
+    "rel": "units/cards-to-network.js",
+    "sha256": "6219b1f0be48211bd920993bd9fec7c09bbcd69fc71dd91e73a56d0f37aab0b7",
+    "size": 35881,
+    "cat": "unit"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "LICENSE",
+    "sha256": "0f1d5e25e1035cf4fb24809d66dff30642a2d4c5a33837ba7e0e8af4ff66fdfc",
+    "size": 1067,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "README.md",
+    "sha256": "a3d85521ca7c34ba3a4c013a3cfa77f30bc9890dd822aef921a233efa87a2310",
+    "size": 1538,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "audio_timeline.json",
+    "sha256": "a52ec43ff01a36aafc99b9312b12542f088cac49423fc16e2329669164fbd68b",
+    "size": 958,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "config.js",
+    "sha256": "b193bbf4f710883657a04d01bf268386272368055ba4e6135f524f45480a8ae9",
+    "size": 462,
+    "cat": "config"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "lib.js",
+    "sha256": "feced1178a494b7b7bd7f1632f5c25652d6e06e304bcd99dcd085a0f4b5bcd33",
+    "size": 13841,
+    "cat": "lib"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "manifest.json",
+    "sha256": "82d7754e60296714526471834fbef868c352537d5bf4f67961c448042128d970",
+    "size": 19705,
+    "cat": "manifest"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.css",
+    "sha256": "9e030169becf590a62d69caa90bddff19c3e6153e017f9783dcef4347e882b63",
+    "size": 1448,
+    "cat": "style"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "portrait.js",
+    "sha256": "ebbd7ab6ca09f2010e01fa0bd95e7630981e9ea4b092646a1a0a0df09c04871e",
+    "size": 14509,
+    "cat": "layout"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "presenter_motion.js",
+    "sha256": "7a1d4060448d8c64e5125007e0b842bb76fc440a7aa67c5f4bdd4fa17010fe40",
+    "size": 7759,
+    "cat": "runtime"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "review.json",
+    "sha256": "30b07f77d165525f3331a15fdd89daafb5dfe4142cbf16ec1425224fc6478fd6",
+    "size": 798,
+    "cat": "doc"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "style.css",
+    "sha256": "dca5800cbbda221d3cb60376da805827e7382bce7e1bfa54d5fb4c86fc0c6823",
+    "size": 421684,
+    "cat": "style"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-anton.txt",
+    "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "size": 4484,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-caveat.txt",
+    "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b",
+    "size": 4385,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-geist.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "licenses/OFL-geistmono.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "other"
+  },
+  {
+    "pack": "paper-balance",
+    "version": "1.1.1-candidate",
+    "rel": "units/apparent-tension-to-value.js",
+    "sha256": "667261b93a3eee5b501f094319e44e5d4d975f3ee6b544265638bfc221deeda3",
+    "size": 13198,
+    "cat": "unit"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "LICENSE",
+    "sha256": "b337d2f05defc08587e25c9ff3c96ea212290393e20e0f5a67d5c9bc98745a9c",
+    "size": 1088,
+    "cat": "license"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "README.md",
+    "sha256": "d67614855c437989aba0101a7e135d1e2d791420c0ff09d4e52138aad88e75d8",
+    "size": 853,
+    "cat": "doc"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "assets/demo-presenter.svg",
+    "sha256": "fbe491d1262bac6229eebb3c0a2a972b9036cb739b3a1967b3f35d938c09698f",
+    "size": 1089,
+    "cat": "asset"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-400.woff2",
+    "sha256": "b497f5ad478f1b6003996c66738298ea78ea5dc430b6394ca7f6aa613f006fa3",
+    "size": 39980,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/Geist-Regular.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-500.woff2",
+    "sha256": "f99495890dcba5fc23ccebbec0ebe7ae9b994cd8b358a06ca81f88465a19fe21",
+    "size": 40956,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/Geist-Medium.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-600.woff2",
+    "sha256": "45ab21f6c46f159e91eebcaca1007670125730e6a42ac0e533b0d040f2765ed3",
+    "size": 40948,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/Geist-SemiBold.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-700.woff2",
+    "sha256": "a3b7c213389d2a59d82af8b1bc09eedf6a868a250eef6b8baa4c595179c0e6d8",
+    "size": 41080,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/Geist-Bold.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-800.woff2",
+    "sha256": "ea9185d16e0dd5e6e60a531edd15d736d3e7992e07fc4745736209000f92365d",
+    "size": 41496,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-sans/Geist-Black.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-mono-400.woff2",
+    "sha256": "25ab1a13181fb6c094e7c3a3ca54209d3f6c0f769d198d81121792a7e62bc371",
+    "size": 42420,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-Regular.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-mono-500.woff2",
+    "sha256": "9baf6f1a0d90ad49817d196cb23e068fbe94eff217786de019858ad8380bad64",
+    "size": 43440,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-Medium.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/geist-mono-600.woff2",
+    "sha256": "c5858a103e3c49dcac392f63b20948e50785836d71875c8b2bc5ccb32b314ef0",
+    "size": 43660,
+    "cat": "font",
+    "source": "https://cdn.jsdelivr.net/npm/geist@1.3.1/dist/fonts/geist-mono/GeistMono-SemiBold.woff2",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/anton-400.woff2",
+    "sha256": "82cc85bd416dc825c05b4264a8a58e189e528fed8a05fbd471b5493e010d623b",
+    "size": 8680,
+    "cat": "font",
+    "source": "https://fonts.googleapis.com/css2?family=Anton (woff2 via fonts.gstatic.com)",
+    "downloaded": "2026-10-17"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/OFL-geist.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "license"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/OFL-geistmono.txt",
+    "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f",
+    "size": 4387,
+    "cat": "license"
+  },
+  {
+    "pack": "_adu",
+    "version": "root",
+    "rel": "fonts/OFL-anton.txt",
+    "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4",
+    "size": 4484,
+    "cat": "license"
+  }
+]

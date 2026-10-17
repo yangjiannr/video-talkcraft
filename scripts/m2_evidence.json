@@ -1,0 +1,12 @@
+[
+  { "pack": "editorial-performance", "unit": "claim-and-response" },
+  { "pack": "vibrant-color-performance", "unit": "answer-to-question", "layouts": ["portrait"] },
+  { "pack": "vivid-sticker-performance", "unit": "prepared-to-reuse" },
+  { "pack": "doubao-console-performance", "unit": "three-step-chat" },
+  { "pack": "kinetic-performance", "unit": "claim-and-response" },
+  { "pack": "stage-performance", "unit": "claim-and-response" },
+  { "pack": "classic-performance", "unit": "claim-into-container" },
+  { "pack": "continuous-performance", "unit": "claim-into-container" },
+  { "pack": "paper-ball-performance", "unit": "cards-to-network" },
+  { "pack": "paper-balance", "unit": "apparent-tension-to-value" }
+]
