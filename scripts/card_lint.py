@@ -2,6 +2,7 @@
 
 用法：
   python3 scripts/card_lint.py <工程src目录> [slug,slug,...]
+  python3 scripts/card_lint.py --adu [slug,slug,...]
   slug 列表给出时逐一要求存在（从 SHOTBOOK 用到的卡列出）；省略时只查
   <工程src>/cards/ 里已有的文件（此时"漏复制整张卡"查不出来，尽量传全量清单）。
 
@@ -13,6 +14,11 @@
      （difflib；改 CONFIG/theme/文案在容忍内，从零重写过不了）。
 
 template 目录按脚本自身位置解析（scripts/ 的上一级 / template/cards）。
+
+--adu 模式（adu 复刻，设计 §12.3 卡级验收第 3 条）：
+  - 工程 tsx = workbench/src/cards/gen/adu-<slug>.tsx（参数化卡，gen-index 注册源）
+  - template 副本 = workbench/tplcards/adu-<slug>.tsx（与 template/cards 同步；0.55 相似度）
+  - 副本缺失登记为 WARN（M3 铺量门转 FAIL），gen 缺失为 FAIL。
 """
 import difflib
 import re
@@ -27,7 +33,46 @@ def norm(text: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+def check_adu(slugs):
+    """adu 复刻模式：gen tsx 存在性（硬）+ tplcards 副本 0.55 相似度（缺副本=WARN）。"""
+    root = Path(__file__).resolve().parent.parent
+    gen_dir = root / "workbench" / "src" / "cards" / "gen"
+    tpl_dir = root / "workbench" / "tplcards"
+    if not slugs:
+        slugs = sorted(p.stem.replace("adu-", "", 1) for p in gen_dir.glob("adu-*.tsx"))
+        print(f"（未传 slug 清单，扫描 gen 目录 {len(slugs)} 张 adu 卡）")
+    if not slugs:
+        print("FAIL: workbench/src/cards/gen/ 里没有 adu-*.tsx——没有任何复刻卡入库")
+        return 1
+
+    bad = 0
+    for slug in slugs:
+        gen = gen_dir / f"adu-{slug}.tsx"
+        if not gen.exists():
+            print(f"MISS {slug}: gen 缺 adu-{slug}.tsx（没转写入库）")
+            bad += 1
+            continue
+        tpl = tpl_dir / f"adu-{slug}.tsx"
+        if not tpl.exists():
+            print(f"WARN {slug}: tplcards 无 adu-{slug}.tsx 副本（M3 铺量门转 FAIL）")
+            continue
+        ratio = difflib.SequenceMatcher(
+            None, norm(tpl.read_text()), norm(gen.read_text())
+        ).ratio()
+        ok = ratio >= THRESHOLD
+        bad += 0 if ok else 1
+        print(f"{'OK  ' if ok else 'FAIL'} {slug}: 工程 tsx 存在, 副本相似度 {ratio:.2f}"
+              + ("" if ok else f" < {THRESHOLD}"))
+    print(f"\n{'PASS' if bad == 0 else 'FAIL'}: adu 卡工程存在性 + 副本保真")
+    return 0 if bad == 0 else 1
+
+
 def main() -> int:
+    args = sys.argv[1:]
+    if args and args[0] == "--adu":
+        slugs = [s.strip() for s in args[1].split(",") if s.strip()] if len(args) > 1 else []
+        return check_adu(slugs)
+
     src = Path(sys.argv[1])
     cards_dir = src / "cards"
     if len(sys.argv) > 2:

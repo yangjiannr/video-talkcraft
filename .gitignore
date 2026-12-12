@@ -47,3 +47,7 @@ demos/_lib/sfx/*.mp3
 
 # 实验室 / 调研中间产物（一页多舞台测试 HTML、给用户确认用的原型与素材脚本）不进库（2026-09-05 用户定版）
 demos/_lab/
+
+# 画廊公网部署打包产物（构建物，可重新生成）
+video-talkcraft-gallery-deploy.tar.gz
+*-deploy.tar.gz

@@ -196,6 +196,47 @@
   #selbar button { font-size:13px; padding:7px 14px; border-radius:8px; border:1px solid var(--btn-line);
     background:var(--btn); color:var(--txt); cursor:pointer; font-family:inherit; }
   #selbar button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+
+  /* ── 手机端适配：≤760px 单列/紧凑布局；>760px 桌面端完全不受影响 ── */
+  @media (max-width:760px) {
+    .topbar { padding:10px 14px; gap:8px; }
+    .topbar h1 { font-size:17px; }
+    .topbar h1 .sub { display:none; }
+    .tbtn { font-size:13px; padding:0 11px; }
+    .tbtn .lb { display:none; }
+    .tabs { flex-wrap:wrap; top:51px; padding:0 14px; }
+    .tabs .spacer { display:none; }
+    .cats { gap:22px; }
+    .tab { font-size:14px; padding:12px 2px 10px; }
+    .search { flex:1 1 100%; width:auto; margin:0 0 10px; }
+    .search input { font-size:16px; padding:7px 13px; }   /* 16px 防 iOS 聚焦自动放大 */
+    .hero { grid-template-columns:1fr; gap:14px; padding:16px 14px 4px; }
+    .hero-info h2 { font-size:21px; }
+    .hero-info h2 code { margin-left:8px; }
+    .hero-scope { max-height:104px; }
+    .hero-act { flex-wrap:wrap; }
+    .hero-hint { display:none; }   /* 键盘快捷键提示对触屏无意义 */
+    .strip-wrap { padding:12px 14px 4px; }
+    .chip-card { flex-basis:140px; }
+    .section { padding:20px 14px 4px; }
+    .sec-grid { grid-template-columns:1fr; gap:12px; }
+    dialog { max-height:92vh; }
+    .dlg-body { padding:8px 16px 22px; font-size:13.5px; overflow-wrap:anywhere; }
+    .dlg-body table { display:block; overflow-x:auto; }
+    #selbar { left:10px; right:10px; transform:none; bottom:calc(12px + env(safe-area-inset-bottom));
+      flex-wrap:wrap; gap:8px 10px; }
+    #selbar .names { max-width:100%; }
+  }
+  @media (max-width:430px) {
+    .topbar h1 { font-size:16px; }
+    .tbtn { padding:0 10px; }
+    .follow-btn .follow-lb { display:none; }   /* 收窄为图标，防顶栏溢出 */
+  }
+  /* 触屏设备无 hover：主屏左右切换按钮常显；关注作者菜单改点按展开 */
+  @media (hover:none) {
+    .hero-player .nav { opacity:1; }
+    .follow.open .menu { display:block; }
+  }
 </style>
 </head>
 <body>
@@ -203,7 +244,7 @@
   <h1>video-talkcraft <span class="sub" id="h1sub">· 口播动效库</span></h1>
   <span class="tb-spacer"></span>
   <div class="follow">
-    <button class="tbtn follow-btn" id="followBtn"><span id="followTxt">关注作者</span>
+    <button class="tbtn follow-btn" id="followBtn"><span id="followTxt" class="follow-lb">关注作者</span>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
     </button>
     <div class="menu"><div class="menu-in">
@@ -221,11 +262,11 @@
   </div>
   <a class="tbtn" id="starBtn" href="https://github.com/Vincentwei1021/video-talkcraft" target="_blank" rel="noopener">
     <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
-    <span>Star</span><span class="cnt" id="starCnt"></span></a>
+    <span class="lb">Star</span><span class="cnt" id="starCnt"></span></a>
   <button class="tbtn icon-only" id="themeBtn" title="切换深/浅色"></button>
   <button class="tbtn" id="langBtn" title="Switch language">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-    <span id="langTxt">English</span></button>
+    <span id="langTxt" class="lb">English</span></button>
 </div>
 <div class="tabs">
   <div class="cats" id="cats"></div>
@@ -336,6 +377,12 @@ $("langBtn").addEventListener("click", () => {
   try { localStorage.setItem("vtc-lang", LANG); } catch (e) {}
   applyI18n(); render();
 });
+/* 触屏无 hover：关注作者菜单改为点按展开/收起（桌面端仍走 hover，不受影响） */
+if (matchMedia("(hover: none)").matches) {
+  const fw = document.querySelector(".follow");
+  $("followBtn").addEventListener("click", (e) => { fw.classList.toggle("open"); e.stopPropagation(); });
+  document.addEventListener("click", (e) => { if (!fw.contains(e.target)) fw.classList.remove("open"); });
+}
 
 /* ── 首次手势解锁：刷新后主屏不带声自动播（浏览器策略禁止），
    改为显示点击播放层；任何一次点击/按键后，后续主屏都直接自动播放（有声）。 ── */

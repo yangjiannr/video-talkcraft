@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "card": "adu-editorial-claim-and-response",
+    "pack": "editorial-performance",
+    "version": "1.2.1-candidate",
+    "source": { "start": 0, "end": 15.466 },
+    "sourceBlockSha256": "8dc7ae6048aba879a1bf78f18fb0953c280ceb7a9b61b50815401aee89697fd0",
+    "manifest": "workbench/_adu/editorial-performance/1.2.1-candidate/manifest.json",
+    "clock": "tSource = frame/30（SOURCE_START=0）",
+    "frozen": "2026-10-17",
+    "note": "保真对照 props：全部取 manifest slots 的 sourceText 原文（非 inputExample 候选值）；与壳 evidence 同文案对照。"
+  },
+  "props": {
+    "orientation": "landscape",
+    "hostMode": "placeholder",
+    "chapter": "01",
+    "chapterCount": "10",
+    "brand": "本期品牌",
+    "label": "公开方法",
+    "presenterLabel": "// on air · 本期品牌",
+    "claimLine1": "公开蒸馏",
+    "claimLine2": "剪辑能力",
+    "claimContext": "从一支成片，到一套制作方法",
+    "methodHeading": "方法索引",
+    "methodName": "adu-motion-video",
+    "steps0": "01　场景与动画",
+    "steps1": "02　声音与节奏",
+    "steps2": "03　导出与复用",
+    "audience": "Codex　／　豆包　／　更多助手",
+    "proofLine1": "这条视频",
+    "proofLine2": "就在使用它",
+    "proofNote": "把方法，落实到这支成片",
+    "responseContext": "个人吐槽 · 不是平台通知",
+    "responseLine1": "永久",
+    "responseLine2": "黑名单？",
+    "responseConclusion": "方法，照样公开。"
+  },
+  "maxChars": {
+    "claimLine1": 6, "claimLine2": 6, "claimContext": 24,
+    "methodHeading": 7, "methodName": 24,
+    "steps0": 16, "steps1": 16, "steps2": 16,
+    "audience": 28,
+    "proofLine1": 6, "proofLine2": 6, "proofNote": 22,
+    "responseContext": 22, "responseLine1": 4, "responseLine2": 6, "responseConclusion": 14,
+    "presenterLabel": 32, "brand": 30, "label": 18, "chapter": 3, "chapterCount": 3
+  },
+  "compareTimesSec": [3.1, 8.5, 13.93],
+  "compareShellFrames": { "3.1": 93, "8.5": 255, "13.93": 418 },
+  "noteShellClock": "壳证据帧号为 30fps 语义（实证：f93=cover 完整在场=3.1s，f255=方法索引已收束=8.5s，f418=黑卡+joke 完整=13.93s），非 manifest 60fps。"
+}

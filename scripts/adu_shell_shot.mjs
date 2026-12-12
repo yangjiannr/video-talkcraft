@@ -206,14 +206,22 @@ async function shoot(browser, base, item, layout, frames, log, man, uiMode) {
              (window.PORTRAIT_REPORT.status.startsWith('geometry-ready') ||
               window.PORTRAIT_REPORT.status.startsWith('geometry-only'))));
       }
-      /* 等待字体与图片解码（双保险：READY 已等 fonts.ready + imgWait，此处再等所有 img decode） */
+      /* MC-18（闭环核查）：确定性等待——所有图片必须 settle（onload/onerror 都会触发），
+       * 不再用 5s Promise.race 静默兜底（异步解码竞态 → 同参重跑 MD5 不稳）。
+       * 15s 上限仅在图片既不 complete 也不触发事件时超时，记 decodeFail 计入 FAIL。 */
       log(`  … decode ${layout}-f${f}`);
-      await page.evaluate(() => Promise.race([
-        Promise.all(
-          [...document.images].map(im => im.complete ? Promise.resolve() : new Promise(r => { im.onload = im.onerror = r; }))
-        ),
-        new Promise(r => setTimeout(r, 5000))
-      ]));
+      const decodeFail = await page.evaluate(() => new Promise(resolve => {
+        const imgs = [...document.images].filter(im => !im.complete);
+        if (!imgs.length) return resolve(false);
+        let settled = 0, done = false;
+        const fin = () => { if (!done) { done = true; resolve(false); } };
+        const timer = setTimeout(() => { done = true; resolve(true); }, 15000);
+        imgs.forEach(im => {
+          im.addEventListener('load', () => { if (++settled === imgs.length) { clearTimeout(timer); fin(); } }, { once: true });
+          im.addEventListener('error', () => { if (++settled === imgs.length) { clearTimeout(timer); fin(); } }, { once: true });
+        });
+      }));
+      if (decodeFail) failed.push(`decode-timeout ${layout}-f${f}`);
       log(`  … shot ${layout}-f${f}`);
       const stage = await page.$('#stage');
       const box = await stage.boundingBox();
@@ -269,6 +277,7 @@ const outOverride = arg('--out', null);
 const port = Number(arg('--port', '8123'));
 const uiMode = args.includes('--ui');
 const strictMode = args.includes('--strict');
+const twiceMode = args.includes('--twice');
 if (outOverride) { OUT_DIR = path.resolve(outOverride); fs.mkdirSync(OUT_DIR, { recursive: true }); }
 
 /* MC-13（复审）：帧号按每卡时长生成——dur*30 的 0.2/0.55/0.9 位置（不再用固定帧号打天下） */
@@ -288,21 +297,32 @@ const browser = await chromium.launch({
   args: ['--no-sandbox', '--disable-blink-features=AutomationControlled']
 });
 
-const all = [];
 const t0 = Date.now();
-console.log(`[adu_shell_shot] server=${BASE}  browser=msedge  out=${OUT_DIR}${uiMode ? '  [ui-mode]' : ''}${strictMode ? '  [strict-404]' : ''}`);
-for (const item of list) {
-  const version = PACK_VERSIONS[item.pack];
-  const man = await (await fetch(`${BASE}/workbench/_adu/${item.pack}/${version}/manifest.json`)).json();
-  const sceneDef = man.scenes.find(s => s.id === item.unit);
-  if (!sceneDef) throw new Error(`unit '${item.unit}' not in ${item.pack} manifest: ` + man.scenes.map(s => s.id).join(','));
-  const frames = item.frames || autoFrames(sceneDef, man.fps || 60);
-  console.log(`▶ ${item.pack}/${item.unit}  frames=${frames.join(',')}  layouts=${Object.keys(man.layouts || {}).join('+')}`);
-  const want = item.layouts || ['landscape', 'portrait'];
-  if (want.includes('landscape')) all.push(...(await shoot(browser, BASE, item, 'landscape', frames, console.log, man, uiMode)));
-  if (want.includes('portrait') && (man.layouts || {})['portrait']) {
-    all.push(...(await shoot(browser, BASE, item, 'portrait', frames, console.log, man, uiMode)));
+console.log(`[adu_shell_shot] server=${BASE}  browser=msedge  out=${OUT_DIR}${uiMode ? '  [ui-mode]' : ''}${strictMode ? '  [strict-404]' : ''}${twiceMode ? '  [twice-md5]' : ''}`);
+
+/* MC-18：runOnce 抽成函数，--twice 时连跑两遍比对 MD5（确定性取样自检） */
+async function runOnce() {
+  const out = [];
+  for (const item of list) {
+    const version = PACK_VERSIONS[item.pack];
+    const man = await (await fetch(`${BASE}/workbench/_adu/${item.pack}/${version}/manifest.json`)).json();
+    const sceneDef = man.scenes.find(s => s.id === item.unit);
+    if (!sceneDef) throw new Error(`unit '${item.unit}' not in ${item.pack} manifest: ` + man.scenes.map(s => s.id).join(','));
+    const frames = item.frames || autoFrames(sceneDef, man.fps || 60);
+    console.log(`▶ ${item.pack}/${item.unit}  frames=${frames.join(',')}  layouts=${Object.keys(man.layouts || {}).join('+')}`);
+    const want = item.layouts || ['landscape', 'portrait'];
+    if (want.includes('landscape')) out.push(...(await shoot(browser, BASE, item, 'landscape', frames, console.log, man, uiMode)));
+    if (want.includes('portrait') && (man.layouts || {})['portrait']) {
+      out.push(...(await shoot(browser, BASE, item, 'portrait', frames, console.log, man, uiMode)));
+    }
   }
+  return out;
+}
+const all = await runOnce();
+let all2 = null;
+if (twiceMode) {
+  console.log('[adu_shell_shot] --twice：第二遍重跑（确定性自检）…');
+  all2 = await runOnce();
 }
 await browser.close();
 srv.close();
@@ -332,6 +352,17 @@ for (const x of all) {
   if (diskMd5 !== x.md5) diskMiss.push(`${x.unit}-${x.layout}-f${x.f}: md5 mismatch`);
 }
 
+/* MC-18：--twice 确定性自检——两遍同帧 MD5 必须全等 */
+const twiceMiss = [];
+if (all2) {
+  const byKey = (xs) => new Map(xs.map(x => [`${x.pack}|${x.unit}|${x.layout}|f${x.f}`, x.md5]));
+  const m1 = byKey(all), m2 = byKey(all2);
+  for (const [k, md5] of m1) {
+    if (!m2.has(k)) { twiceMiss.push(`${k}: 第二遍缺失`); continue; }
+    if (m2.get(k) !== md5) twiceMiss.push(`${k}: md5 两遍不一致 ${md5.slice(0, 8)} vs ${m2.get(k).slice(0, 8)}`);
+  }
+}
+
 /* 汇总（MC-14：asset404 记账进 summary；unknown 类 = 真实闭包缺口，计入 FAIL） */
 const unknown404 = serverLog.filter(x => x.kind === 'unknown');
 const summaryPath = path.join(OUT_DIR, 'summary.json');
@@ -341,6 +372,7 @@ fs.writeFileSync(summaryPath, JSON.stringify({
     shots: all.length, asset404: serverLog,
     dupMd5Groups: dupMd5,
     diskMiss,
+    twiceMd5Miss: twiceMiss,
     unknownAsset404: unknown404.length
   },
   shots: all
@@ -352,13 +384,14 @@ const fail = all.filter(x =>
   x.checks.brokenImages > 0 || x.checks.fontErrors > 0 ||
   x.checks.visibleScenes < 1 || x.checks.uniqueColors < 20 || x.checks.clamped);
 console.log(`\n[adu_shell_shot] done in ${((Date.now() - t0) / 1000).toFixed(1)}s  shots=${all.length}  summary=${summaryPath}`);
-if (fail.length || dupMd5.length || unknown404.length || diskMiss.length) {
-  console.log(`[adu_shell_shot] FAILED/ISSUE: shots=${fail.length}  dupMd5=${dupMd5.length}  unknownAsset404=${unknown404.length}  diskMiss=${diskMiss.length}`);
+if (fail.length || dupMd5.length || unknown404.length || diskMiss.length || twiceMiss.length) {
+  console.log(`[adu_shell_shot] FAILED/ISSUE: shots=${fail.length}  dupMd5=${dupMd5.length}  unknownAsset404=${unknown404.length}  diskMiss=${diskMiss.length}  twiceMd5=${twiceMiss.length}`);
   for (const x of fail) console.log(`  - ${x.unit}-${x.layout}-f${x.f}: ${x.error || JSON.stringify(x.checks)}`);
   for (const d of dupMd5) console.log(`  - dupMd5 ${d.group}: f${d.f1}==f${d.f2} ${d.md5}`);
   for (const u of unknown404) console.log(`  - unknownAsset404: ${u.url}`);
   for (const m of diskMiss) console.log(`  - diskMiss: ${m}`);
+  for (const m of twiceMiss) console.log(`  - twiceMd5: ${m}`);
   process.exit(1);
 } else {
-  console.log('[adu_shell_shot] 壳验收检查全部通过（零报错 / 无加载失败 / ready / 竖屏适配 / 非空白：唯一色数≥20、可见场景≥1、同卡帧 MD5 互异、无越界帧、无未知 404 / 磁盘文件 MD5 全等）');
+  console.log('[adu_shell_shot] 壳验收检查全部通过（零报错 / 无加载失败 / ready / 竖屏适配 / 非空白：唯一色数≥20、可见场景≥1、同卡帧 MD5 互异、无越界帧、无未知 404 / 磁盘文件 MD5 全等）' + (twiceMode ? ' / --twice 两遍 MD5 全等' : ''));
 }

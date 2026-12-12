@@ -211,7 +211,7 @@ type HostMode = "video" | "placeholder" | "none";
 |---|---|
 | 一句话/意图 | `semanticUse.purpose` |
 | 适用/避免 | `semanticUse.avoid` |
-| 时长/伸缩边界 | `source.start/end`（时钟契约见 §3）、`minFrames`、`maxHoldFrames`（记录源 fps 原值与 30fps 换算值 round(源帧/源fps×30)；"额外 hold 预算/总上限"语义随 M2 实测回写） |
+| 时长/伸缩边界 | `source.start/end`（时钟契约见 §3）、`minFrames`、`maxHoldFrames`（记录源 fps 原值与 30fps 换算值 round(源帧×30/源fps)；**语义已 M2-5 实测回写：`maxHoldFrames` = 额外 hold 预算（非总上限）——仅 motionWindows 之外的 hold 区可拉长、上限为 maxHoldFrames；窗口内真实运动保持约 1×，不随语速线性缩放；`minFrames` = 总时长下限（不能强行缩短，场景过短/关键词过密时编译明确失败）；基准 = 源时钟 60fps（manifest 帧字段均 60fps 语义）；两端 hold：入场/出场 hold 区可延长，入场音效前移保持声音长度**；承载字段 = `CardDef.meta.stretch{minFrames,maxHoldFrames,srcFps}`（30fps 换算值 + 源 fps），Inspector 消费留待 M3 铺量） |
 | 参数表 | `slots[]`（id/类型/字数上限）+ `inputExample` |
 | 节拍点 | `cues[]` |
 | 动作窗口 | `motionWindows[]` |
